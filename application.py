@@ -41,7 +41,8 @@ def predict_datapoint():
         new_data_scaled = standard_scaler.transform(input_df)
         result = ridge_model.predict(new_data_scaled)
 
-        return render_template('home.html', result=result[0])
+        prediction = max(0.0, float(result[0]))
+        return render_template('home.html', result=round(prediction, 2))
     else:
         return render_template('home.html')
 
