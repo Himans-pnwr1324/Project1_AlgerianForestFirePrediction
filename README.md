@@ -2,7 +2,7 @@ Algerian Forest Fire Prediction
 
 A Machine Learning web application that predicts the Fire Weather Index (FWI) based on meteorological data from the Algerian forest regions (Bejaia and Sidi Bel Abbes).
 
-############## Live Demo: https://project1-algerianforestfireprediction-4.onrender.com/  #######################
+Live Demo: https://project1-algerianforestfireprediction-5.onrender.com
 
 Features
 - EDA & Feature Engineering: Handled missing values, encoded classes, and removed highly correlated features to prevent multicollinearity.
